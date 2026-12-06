@@ -1,0 +1,20 @@
+{
+ "lib": "ansible",
+ "published_words": 3653,
+ "published_funcs": 2904,
+ "published_consts": 749,
+ "dropped_syntax": 6,
+ "dropped_paths": [
+  "ansible.plugins.action.assert.ActionModule",
+  "ansible.plugins.action.assert.ActionModule.run",
+  "ansible.plugins.action.assert.ActionModule.finalize_task_arg",
+  "ansible.plugins.action.assert.str_or_list_of_str",
+  "ansible.modules.assert.DOCUMENTATION",
+  "ansible.modules.assert.EXAMPLES"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 3647,
+ "after_funcs": 2900,
+ "after_consts": 747,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
