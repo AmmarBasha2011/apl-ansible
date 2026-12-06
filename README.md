@@ -24,7 +24,7 @@ pip install ansible-core
 
 ## الكلمات اللي بتضيفها
 
-**3653 عنصراً عربياً** (الدوال: 2904، الثوابت: 749).
+**3647 عنصراً عربياً** (الدوال: 2900، الثوابت: 747).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -181,10 +181,6 @@ pip install ansible-core
 | `انسبل_بارسينج_يامل_لودير_انسيبل_لودير` | `ansible.parsing.yaml.loader.AnsibleLoader` | دالة |
 | `انسبل_بلوجينس_اكتيون_أضف_هوست_اكتيون_مودول` | `ansible.plugins.action.add_host.ActionModule` | دالة |
 | `انسبل_بلوجينس_اكتيون_أضف_هوست_اكتيون_مودول_شغّل` | `ansible.plugins.action.add_host.ActionModule.run` | دالة |
-| `انسبل_بلوجينس_اكتيون_اسيرت_اكتيون_مودول` | `ansible.plugins.action.assert.ActionModule` | دالة |
-| `انسبل_بلوجينس_اكتيون_اسيرت_اكتيون_مودول_شغّل` | `ansible.plugins.action.assert.ActionModule.run` | دالة |
-| `انسبل_بلوجينس_اكتيون_اسيرت_اكتيون_مودول_فيناليز_تاسك_ارج` | `ansible.plugins.action.assert.ActionModule.finalize_task_arg` | دالة |
-| `انسبل_بلوجينس_اكتيون_اسيرت_نص_ور_قائمة_من_نص` | `ansible.plugins.action.assert.str_or_list_of_str` | دالة |
 | `انسبل_بلوجينس_اكتيون_اسيمبل_اكتيون_مودول` | `ansible.plugins.action.assemble.ActionModule` | دالة |
 | `انسبل_بلوجينس_اكتيون_اسيمبل_اكتيون_مودول_شغّل` | `ansible.plugins.action.assemble.ActionModule.run` | دالة |
 | `انسبل_بلوجينس_اكتيون_اسينك_ستاتوس_اكتيون_مودول` | `ansible.plugins.action.async_status.ActionModule` | دالة |
@@ -3402,8 +3398,6 @@ pip install ansible-core
 | `انسبل_مودوليس_ابت_مفتاح_ريتورن` | `ansible.modules.apt_key.RETURN` | ثابت |
 | `انسبل_مودوليس_ابت_مفتاح_يكسامبليس` | `ansible.modules.apt_key.EXAMPLES` | ثابت |
 | `انسبل_مودوليس_ابت_يكسامبليس` | `ansible.modules.apt.EXAMPLES` | ثابت |
-| `انسبل_مودوليس_اسيرت_دوكومينتاتيون` | `ansible.modules.assert.DOCUMENTATION` | ثابت |
-| `انسبل_مودوليس_اسيرت_يكسامبليس` | `ansible.modules.assert.EXAMPLES` | ثابت |
 | `انسبل_مودوليس_اسيمبل_دوكومينتاتيون` | `ansible.modules.assemble.DOCUMENTATION` | ثابت |
 | `انسبل_مودوليس_اسيمبل_ريتورن` | `ansible.modules.assemble.RETURN` | ثابت |
 | `انسبل_مودوليس_اسيمبل_يكسامبليس` | `ansible.modules.assemble.EXAMPLES` | ثابت |
